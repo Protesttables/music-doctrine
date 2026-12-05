@@ -24,7 +24,7 @@ It groups into a few layers:
 
 **Intake, planning, and build.** Originals start from Devan's concept. Blueprint work starts from a donor or reference, with a strict intake protocol for what may be used and how closely. Planning happens as song cards or fuller skeletons. Build doctrine takes a planned or direct request and turns it into a finished generation, along one of those paths.
 
-**Guardrails and evidence.** A form-variety file refuses a default song shape. Taste evidence records what Devan actually keeps and listens to, and it is used as a tiebreaker, not as a genre quota. A small working note tracks how a catalog-mix reading is being applied.
+**Guardrails and evidence.** A form-variety file refuses a default song shape. Taste evidence records what Devan actually keeps and listens to, and it is used as a tiebreaker, not as a genre quota.
 
 The working loop is always the same: Devan sets the concept and the constraints, the system assembles only the doctrine it needs, AI generates, and he decides what survives.
 
@@ -56,7 +56,6 @@ These are the active top-level doctrine files. Purpose only — not the rules th
 | `Build_Doctrine.md` | Build paths after routing: originals, blueprints, and the causality of a song | 134 KB |
 | `Form_Variety_Doctrine.md` | Per-song form selection; no default house arrangement | 5 KB |
 | `Taste_Evidence.md` | What Devan listens to and keeps; a tiebreaker, not a routing rule | 36 KB |
-| `Set_Status_and_AV_Cap.md` | Working note on how a catalog-mix reading is being applied; not a rule owner | 2 KB |
 
 ## Sample
 
